@@ -21,44 +21,52 @@
 <body>
 <main>
   <h1>Focs Privacy Policy</h1>
-  <p class="muted">Last updated November 20, 2026</p>
+  <p class="muted">Last updated November 21, 2026</p>
 
   <div class="card">
-    <p><strong>Short version.</strong> Focs has no ads, no analytics and no tracking. Your timer history, tasks and schedule stay on your device and in your own iCloud. Friends can see your focus totals only if you turn Friends on.</p>
+    <p><strong>Short version.</strong> Focs has no ads, no analytics and no tracking. Your timer history, tasks and schedule stay on your device unless you pair your iPhone and iPad, and then they are encrypted so only your devices can read them. Your settings and saved spots are kept in your own iCloud unless you turn off iCloud sync. Friends can see your focus totals only if you turn Friends on.</p>
   </div>
 
   <h2>What stays on your device</h2>
   <ul>
-    <li>Focus sessions, stats, streaks, tasks, classes, schedules and settings.</li>
+    <li>Focus sessions, stats, streaks, tasks, classes and schedules, unless you sync your devices (see below).</li>
     <li>The apps and sites you choose to block. Blocking uses Apple's Screen Time on your device; Focs cannot see which apps you use.</li>
-    <li>Your focus spots and your location. Location is checked on your device to notice when you arrive at a spot you saved.</li>
-    <li>Your name, if you use Sign in with Apple. Focs does not receive or store your email address.</li>
+    <li>Your location. If you turn on Focus spots, Focs checks your location once when a session starts, and when you save a spot where you are, to see if you are at a spot you saved. If you also turn on arrival nudges, it asks for Always access and lets iPhone watch for you arriving at up to 20 spots. Your live location is never uploaded. Spots you save sync as described below.</li>
     <li>Study buddies. When you focus alongside a friend (you joined their session, or you were both at the same spot), Focs counts it on your device to show how often you study together. It is never uploaded, and it is removed when you remove or block that friend.</li>
+    <li>Your blocked friends list, and anything you export. Export saves a file you choose where to put; Focs sends nothing.</li>
+    <li>Widgets, the Live Activity, Siri and the Share menu read Focs data on your device. Text you share to Focs is turned into tasks on your device.</li>
   </ul>
+  <p>Focs 1.0 has no account and no sign-in. The only name it keeps is the Friends name you type.</p>
 
   <h2>What is stored in iCloud</h2>
   <ul>
-    <li><strong>Sync.</strong> If you sync between your iPhone and Mac, your data is encrypted on your device before it is uploaded to Apple's iCloud (CloudKit). Only devices you have paired can read it. The developer cannot.</li>
-    <li><strong>Friends (optional, off by default).</strong> When you turn Friends on, Focs publishes a profile to CloudKit with your display name, your friend code, your focus minutes (today, this week, the last seven days, total, best day) and your streak. Anyone you give your code to can see it.</li>
-    <li><strong>Spot sharing (optional, off by default).</strong> If you turn it on, friends you approve can see a pin for a spot you marked shareable while you are in a session there. The location is encrypted so that only those friends can read it. Focs never shares your live location.</li>
-    <li><strong>Invites.</strong> When you add a friend's code, Focs records that your account was invited by theirs, so they can earn the invite reward. The record holds two anonymous iCloud account identifiers and nothing else.</li>
+    <li><strong>iCloud sync (on by default).</strong> Your settings and saved focus spots (names and places) are kept in your own iCloud so they follow you to a new device. Turn it off in Settings &gt; Data &gt; iCloud sync.</li>
+    <li><strong>Device sync.</strong> If you pair your iPhone and iPad, your tasks, classes, sessions, daily stats, spots, blocked times, timer settings, the timer that is running, your Friends name, your friend code and the codes of friends you added are encrypted on your device before they are uploaded. They are stored in Focs's shared iCloud database (CloudKit), not your own iCloud storage. Only your paired devices can read them. The developer cannot. What anyone else could see is a random group id, a version number and when each record changed. Nothing uploads until you pair. When something changes, Apple sends your other devices a silent notification so they can fetch it.</li>
+    <li><strong>Friends (optional, off by default).</strong> When you turn Friends on, Focs publishes a profile to CloudKit with your display name, your friend code, your focus minutes (today, this week, the last seven days, total, best day), your streak, when it was last updated, and a key friends use to encrypt spot sharing. The profile is tied to an anonymous iCloud account id, not your name or email. Anyone who has your 6-character code can see it. You can reset your code in Friends so the old one finds nothing.</li>
+    <li><strong>Turning Friends off.</strong> If iCloud sync is on on each device, the Friends switch is the same on all of them. Turning it off on one turns it off everywhere, and no device publishes your profile until you turn Friends back on. Your public profile is emptied: name, stats, code and keys are removed. An empty record stays until you delete your data.</li>
+    <li><strong>Spot sharing (optional, off by default).</strong> If you turn it on, friends you approve can see a spot you marked shareable while you are in a session there: the spot's name, where it is, when your session started and when it should end. This is encrypted so only those friends can read it, and they stop seeing it within 5 minutes after the session should end, or as soon as you stop sharing. Focs never shares your live location.</li>
+    <li><strong>Invites.</strong> The first time you add a friend's code, Focs records once that your account was invited by theirs, so they can earn the invite reward (an App Store offer code). The record holds two anonymous iCloud account ids and the date it was made.</li>
   </ul>
+  <p>Your Friends profile and invite record stay until you delete your data. Turning Friends off empties the profile.</p>
 
   <h2>Calendars</h2>
-  <p>If you connect a calendar or paste a calendar link (for example from Google Calendar or Canvas), Focs downloads your events straight to your device to plan around them. They are not sent anywhere else.</p>
+  <p>If you connect your iPhone calendar, Focs reads your events on your device and never changes them. If you paste a calendar link (for example from Google Calendar or Canvas), your device downloads it straight from that link's website, on its own at most every 15 minutes or when you tap Refresh now, so that website sees the request. The link and your events stay on your device. Canvas assignments you turn into tasks are treated like other tasks and are included in device sync if you use it.</p>
 
   <h2>Purchases</h2>
   <p>Purchases are handled by Apple. Focs learns only whether you have Focs Pro. It never sees your payment details.</p>
+
+  <h2>Email to the developer</h2>
+  <p>Support and Report open an email to the developer in your mail app. Nothing is sent unless you send it. A report includes the friend's code and name and whatever you write.</p>
 
   <h2>What Focs does not do</h2>
   <ul>
     <li>No advertising, analytics or third-party tracking code.</li>
     <li>No selling or sharing of your data with anyone.</li>
-    <li>No servers run by the developer. Everything that leaves your device goes to Apple's iCloud.</li>
+    <li>No servers run by the developer. Data leaves your device only to Apple (iCloud, CloudKit, the App Store and notifications), to the website of a calendar link you paste, or by email you choose to send.</li>
   </ul>
 
   <h2>Deleting your data</h2>
-  <p>Deleting the app removes everything stored on your device. You can remove iCloud data in Settings &gt; your name &gt; iCloud &gt; Manage Storage. To have your Friends profile and invite record deleted, email the address below with your friend code and it will be removed.</p>
+  <p>Go to Settings &gt; Data &gt; Delete my data. It deletes your Friends profile, your invite record, your synced records, your iCloud sync data and everything Focs keeps on this device, then closes the app. If iCloud can't be reached, the app tells you the cloud part was not deleted so you can run it again. Deleting the app only removes data on your device and leaves your iCloud data, so use Delete my data first. You can also email the address below for help.</p>
 
   <h2>Children</h2>
   <p>Focs is not directed at children under 13 and does not knowingly collect personal information from them.</p>
