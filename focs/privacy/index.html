@@ -52,6 +52,16 @@
   <h2>Calendars</h2>
   <p>If you connect your iPhone calendar, Focs reads your events on your device and never changes them. If you paste a calendar link (for example from Google Calendar or Canvas), your device downloads it straight from that link's website, on its own at most every 15 minutes or when you tap Refresh now, so that website sees the request. The link and your events stay on your device. Canvas assignments you turn into tasks are treated like other tasks and are included in device sync if you use it.</p>
 
+  <h2>Focs for Mac</h2>
+  <ul>
+    <li><strong>Sync.</strong> The Mac app uses the same encrypted device sync as iPhone and iPad, through Focs's CloudKit database. Your data is encrypted on your Mac before it is uploaded, and only your paired devices can read it. The sync code is kept in your iCloud Keychain so your devices can find each other.</li>
+    <li><strong>Website blocking.</strong> To block sites in every browser, Focs adds a marked section to the hosts file on your Mac (<code>/etc/hosts</code>) while you focus, and removes it afterwards. To do this it installs a small helper, only after you allow it with your Mac password. Your browsing is never read or uploaded.</li>
+    <li><strong>App blocking.</strong> During a focus session, Focs hides or quits the apps you chose on your Mac. Your list of blocked apps, blocking schedules and the blocking log stay on your Mac and are not synced.</li>
+    <li><strong>Calendars.</strong> If you connect your Mac calendar, Focs reads your events on your Mac and they stay on your Mac. If you import events as classes, those classes are treated like other classes and are included in device sync if you use it.</li>
+    <li><strong>Updates.</strong> Check for Updates contacts jonathanschwartz.dev only when you choose it. It downloads a small file with the latest version number. It sends no account, data or identifier, only what any web request carries: your IP address and the standard header naming the app version and macOS version. If a newer version exists, Focs opens the download page in your browser; it never downloads or installs anything on its own.</li>
+    <li>The Mac app has no ads and no analytics, and does not track your location.</li>
+  </ul>
+
   <h2>Purchases</h2>
   <p>Purchases are handled by Apple. Focs learns only whether you have Focs Pro. It never sees your payment details.</p>
 
@@ -62,7 +72,7 @@
   <ul>
     <li>No advertising, analytics or third-party tracking code.</li>
     <li>No selling or sharing of your data with anyone.</li>
-    <li>No servers run by the developer. Data leaves your device only to Apple (iCloud, CloudKit, the App Store and notifications), to the website of a calendar link you paste, or by email you choose to send.</li>
+    <li>No servers run by the developer. Data leaves your device only to Apple (iCloud, CloudKit, the App Store and notifications), to the website of a calendar link you paste, to jonathanschwartz.dev when you choose Check for Updates in Focs for Mac, or by email you choose to send.</li>
   </ul>
 
   <h2>Deleting your data</h2>

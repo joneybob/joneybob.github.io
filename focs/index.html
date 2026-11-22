@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focs</title>
+<meta name="description" content="Focs is a focus timer and day planner for students, black and white, built around your class schedule. For iPhone, iPad and Mac.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --bg: #fff; --fg: #000; --muted: #6b6b6b; --card: #f5f5f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #fff; --muted: #9a9a9a; --card: #1c1c1e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 34px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; }
+  .muted { color: var(--muted); }
+  .card { background: var(--card); border-radius: 16px; padding: 16px 18px; margin: 24px 0; }
+  a { color: inherit; }
+  .lede { font-size: 20px; line-height: 1.45; margin: 12px 0 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 28px 0 0; }
+  .btn { display: inline-block; padding: 12px 18px; border-radius: 12px; font-weight: 600; font-size: 16px; text-decoration: none; border: 1px solid var(--fg); }
+  .btn.primary { background: var(--fg); color: var(--bg); }
+  .btn.secondary { background: transparent; color: var(--fg); border-color: var(--muted); }
+  .btn.soon { color: var(--muted); border-style: dashed; font-weight: 500; }
+  .features { list-style: none; padding: 0; display: grid; gap: 12px; margin: 0; }
+  .features li { background: var(--card); border-radius: 12px; padding: 14px 16px; margin: 0; }
+  .features b { display: block; }
+  nav.foot { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Focs</h1>
+  <p class="muted">For iPhone, iPad and Mac</p>
+  <p class="lede">A focus timer and day planner for students. Black and white, and built around your class schedule.</p>
+
+  <div class="actions">
+    <!-- At launch, replace the next line with:
+         <a class="btn primary" id="app-store" href="https://apps.apple.com/app/id6837422136">Download on the App Store</a> -->
+    <span class="btn soon" id="app-store">Coming soon to the App Store</span>
+    <!-- When the Mac download is live, restore: <a class="btn secondary" href="/focs/mac/">Focs for Mac</a> -->
+    <span class="btn soon">Focs for Mac coming soon</span>
+  </div>
+
+  <h2>What it does</h2>
+  <ul class="features">
+    <li><b>Timer and app blocking</b>Pomodoro or Flowtime sessions. Choose the apps to block and they stay blocked until the session ends.</li>
+    <li><b>Plan the day around classes</b>Add your classes and Focs fits your tasks into the free time between them.</li>
+    <li><b>Stats</b>Focus time, streaks and how long things really take.</li>
+    <li><b>Friends</b>Optional. Add friends with a code and see each other's focus time.</li>
+  </ul>
+
+  <h2>Focs for Mac</h2>
+  <div class="card">
+    <p>The Mac app has the timer, tasks, planner and stats, blocks websites and apps while you focus, keeps a timer in the menu bar and syncs with the iPhone app through iCloud. It's free.</p>
+    <!-- When the Mac download is live, restore: <p style="margin:0"><a href="/focs/mac/">Download Focs for Mac</a></p> -->
+    <p class="muted" style="margin:0">Coming soon.</p>
+  </div>
+
+  <h2>More</h2>
+  <nav class="foot" aria-label="Focs pages">
+    <a href="/focs/privacy/">Privacy policy</a>
+    <a href="/focs/support/">Support</a>
+  </nav>
+
+  <h2>Contact</h2>
+  <p><a href="/">Jonathan Schwartz</a> · <a href="mailto:j.create100@gmail.com">j.create100@gmail.com</a></p>
+</main>
+</body>
+</html>
