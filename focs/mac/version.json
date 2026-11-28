@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "build": 29,
+  "build": 30,
   "url": "https://jonathanschwartz.dev/focs/mac/",
   "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg",
-  "notes": "First beta of Focs for Mac.",
+  "notes": "Today looks like the iPhone; delete calendar events from Focs and imported classes no longer show twice; remove classes or stop them from a week on; combine a recitation into its class; Claude can use Focs (Settings > AI Assistants); Classes without gaps.",
   "file": "Focs-1.0.dmg",
-  "sha256": "72cb0f12ee14aa4eab30efde457926cdda170f4fc8d442ac11846bb510986b15",
-  "size": 15314802
+  "sha256": "4f8312a12662d608e9e7bbc6048d129455ce7bbb0593fc8a41551ee4fbba3fb1",
+  "size": 15667859
 }

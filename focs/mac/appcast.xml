@@ -5,12 +5,12 @@
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
       <title>Version 1.0</title>
-      <pubDate>Sat, 28 Nov 2026 03:38:25 GMT</pubDate>
-      <sparkle:version>29</sparkle:version>
+      <pubDate>Sat, 28 Nov 2026 21:26:07 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First beta of Focs for Mac.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg" type="application/octet-stream" sparkle:edSignature="iA6ebhZgMF5ecMVEKapdtbP17o4y/572H9MOhJMSNXXSmT4Lg1pQxaS1dei9XwTLQ9oxZDxT6OdJfqPDyltuCw==" length="15314802" />
+      <description><![CDATA[<p>Today looks like the iPhone; delete calendar events from Focs and imported classes no longer show twice; remove classes or stop them from a week on; combine a recitation into its class; Claude can use Focs (Settings &gt; AI Assistants); Classes without gaps.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg" type="application/octet-stream" sparkle:edSignature="HrBmMflfk6NlTO4CZ+FXQKj6iXFdVDvNVJQ1URyEbDJxZJSmukOS3PAKPKKC3EPEwkz2BKhMRJcH9gUit7S+AQ==" length="15667859" />
     </item>
   </channel>
 </rss>
