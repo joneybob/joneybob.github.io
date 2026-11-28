@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Focs for Mac</title>
+<meta name="description" content="Download Focs for Mac: the focus timer, tasks, planner and stats, with website and app blocking. Free. Syncs with Focs on iPhone through iCloud.">
+<meta property="og:title" content="Focs for Mac">
+<meta property="og:description" content="Close the other tabs. Study timer, planner and blocking for your Mac. Free.">
+<meta property="og:image" content="https://jonathanschwartz.dev/focs/mac/media/timer.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --bg:#fff; --fg:#000; --muted:#6c6c71; --card:#f5f5f5; --line:#e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --fg:#fff; --muted:#8e8e93; --card:#1c1c1e; --line:#2c2c2e; } }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  @media (max-width:600px) { .wrap { padding:0 16px; } }
+
+  .hero { background:#000; color:#fff; overflow:hidden; }
+  .nav { display:flex; align-items:center; justify-content:space-between; padding:22px 0; font-size:15px; }
+  .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:22px; letter-spacing:-.01em; text-decoration:none; }
+  .brand svg { width:32px; height:32px; }
+  .nav .links a { color:#8e8e93; text-decoration:none; margin-left:20px; }
+  .nav .links a:hover { color:#fff; }
+  @media (max-width:520px) { .nav .links a:not(:last-child) { display:none; } }
+  .hero-body { padding:56px 0 0; }
+  h1 { font:700 clamp(48px,8.5vw,108px)/0.98 -apple-system,"SF Pro Display","Helvetica Neue",sans-serif; letter-spacing:-.035em; margin:0; }
+  .sub { color:#8e8e93; font-size:clamp(19px,2.2vw,24px); line-height:1.35; margin:28px 0 0; max-width:560px; }
+  .actions { display:flex; flex-wrap:wrap; gap:14px 18px; align-items:center; margin:36px 0 0; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:15px 24px; border-radius:999px; font-weight:600; font-size:17px; text-decoration:none; background:#fff; color:#000; transition:transform .15s ease; }
+  .btn:hover { transform:translateY(-1px); }
+  .btn svg { width:18px; height:18px; }
+  .meta { color:#8e8e93; font-size:15px; font-variant-numeric:tabular-nums; }
+  .window { margin:64px auto 0; max-width:1040px; border-radius:14px 14px 0 0; background:#fff; box-shadow:0 0 0 1px #2a2a2a,0 40px 120px rgba(255,255,255,.08); overflow:hidden; transform:translateY(1px); }
+  .bar { height:34px; display:flex; align-items:center; gap:8px; padding:0 14px; background:#ececee; border-bottom:1px solid #dcdce0; }
+  .bar i { width:12px; height:12px; border-radius:50%; background:#c2c2c6; display:block; }
+  .window img { display:block; width:100%; height:auto; }
+
+  section { padding:96px 0 0; }
+  .kicker { font:600 13px/1 -apple-system,sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 14px; }
+  h2 { font:700 clamp(32px,4.6vw,52px)/1.05 -apple-system,"SF Pro Display","Helvetica Neue",sans-serif; letter-spacing:-.025em; margin:0 0 18px; }
+  .lede { font-size:20px; line-height:1.45; color:var(--muted); max-width:640px; margin:0; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:48px 0 0; }
+  @media (max-width:860px) { .grid { grid-template-columns:1fr 1fr; } }
+  @media (max-width:560px) { .grid { grid-template-columns:1fr; } }
+  .card { background:var(--card); border-radius:16px; padding:24px; }
+  .card h3 { font-size:19px; margin:14px 0 6px; letter-spacing:-.01em; }
+  .card p { margin:0; color:var(--muted); font-size:16px; line-height:1.5; }
+  .card svg { width:26px; height:26px; }
+  .shot { margin:48px 0 0; border-radius:16px; overflow:hidden; background:var(--card); box-shadow:0 0 0 1px var(--line); }
+  .shot img, .shot video { display:block; width:100%; height:auto; }
+
+  .docs { max-width:720px; }
+  .docs h3 { font-size:20px; margin:40px 0 8px; letter-spacing:-.01em; }
+  .docs p, .docs li { margin:0 0 10px; }
+  .docs ol, .docs ul { padding-left:22px; }
+  .note { background:var(--card); border-radius:16px; padding:18px 20px; margin:16px 0; }
+  code { font:14px/1.5 ui-monospace,Menlo,monospace; background:var(--card); border-radius:6px; padding:1px 6px; overflow-wrap:anywhere; }
+  pre { margin:8px 0 12px; background:var(--card); border-radius:10px; padding:12px 14px; overflow-x:auto; max-width:100%; }
+  pre code { background:none; padding:0; white-space:pre; overflow-wrap:normal; }
+  .muted { color:var(--muted); }
+
+  .cta { background:#000; color:#fff; margin:112px 0 0; padding:88px 0; text-align:center; }
+  .cta svg.mark { width:64px; height:64px; margin:0 auto 24px; display:block; }
+  .cta h2 { margin:0 0 28px; }
+  .cta .actions { justify-content:center; margin:0; }
+  footer { padding:28px 0 40px; font-size:14px; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; }
+  footer a { text-decoration:none; } footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/focs/"><svg viewBox="0 0 654 654" aria-hidden="true"><circle cx="327" cy="327" r="311.8" fill="none" stroke="#fff" stroke-width="30.5"/><path d="M327 327V109M327 327L489.9 426.8" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg>Focs</a>
+      <div class="links"><a href="#features">Features</a><a href="#install">Install</a><a href="/focs/support/">Support</a></div>
+    </nav>
+    <div class="hero-body">
+      <h1>Close the<br>other tabs.</h1>
+      <p class="sub">Study timer, planner and blocking for your Mac. Syncs with Focs on iPhone.</p>
+      <div class="actions">
+        <a class="btn" id="download" href="/focs/mac/Focs-1.0.dmg" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download for Mac
+        </a>
+        <span class="meta"><span id="version">Version 1.0</span> · Free · macOS 14 or later</span>
+      </div>
+    </div>
+    <div class="window">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <img src="/focs/mac/media/timer.jpg" alt="Focs for Mac timer screen with a 25 minute focus timer, today's plan and blocking settings" width="1800" height="856">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="features">
+    <div class="wrap">
+      <p class="kicker">What's in it</p>
+      <h2>Everything from your phone,<br>on the screen you work on.</h2>
+      <p class="lede">The same timer, tasks and planner as Focs on iPhone, with blocking that keeps the rest of your Mac quiet while you focus.</p>
+      <div class="grid">
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Pomodoro and Flowtime</h3>
+          <p>Focus blocks with breaks, or work until you lose steam. Every session links to a task.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+          <h3>A plan for today</h3>
+          <p>Tasks and classes go in, and Focs fits your work around your schedule. Press Start plan and go.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>
+          <h3>Site and app blocking</h3>
+          <p>Distracting sites are blocked in every browser, and apps you pick hide or quit while you focus.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          <h3>Stats and streaks</h3>
+          <p>Focus time, streaks and trends, so you can see the week add up.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          <h3>Menu bar and shortcuts</h3>
+          <p>A timer in the menu bar, a mini timer, and keys for start, skip and stop.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg>
+          <h3>Syncs with your iPhone</h3>
+          <p>Tasks, plans and a running timer move between devices through iCloud, encrypted end to end.</p>
+        </div>
+      </div>
+      <div class="shot"><img src="/focs/mac/media/today.jpg" alt="Focs for Mac Today screen with the task planned now and the day's agenda" width="1800" height="856" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="kicker">See it move</p>
+      <h2>Start a session in one key.</h2>
+      <div class="shot"><video src="/focs/mac/media/preview.mp4" poster="/focs/mac/media/preview.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap docs">
+      <p class="kicker">Install</p>
+      <h2>Up and running in a minute.</h2>
+      <ol>
+        <li>Open <code>Focs-1.0.dmg</code> from your Downloads folder.</li>
+        <li>Drag Focs to the Applications folder.</li>
+        <li>Open Focs from Applications. The first time, macOS asks if you want to open an app downloaded from the internet. Click Open.</li>
+        <li>To sync, go to Settings &gt; Sync &amp; Account &gt; Set up sync and enter the code from Focs on your iPhone, or start a new sync group.</li>
+      </ol>
+
+      <h3>Website blocking and your Mac password</h3>
+      <div class="note">
+        <p>Website blocking works in every browser by adding the sites to your Mac's system hosts file (<code>/etc/hosts</code>). Changing that file needs an administrator, so the first focus session after Focs opens asks for <strong>your Mac password</strong> once. That installs a small helper that adds a marked Focs section to the hosts file and touches nothing else in it.</p>
+        <p style="margin:0">If you say no, the timer still runs without website blocking, and Focs offers Try again. App blocking needs no password.</p>
+      </div>
+      <p>The block is removed when the session pauses, stops or ends, and when you quit Focs. If your Mac restarts in the middle of a session, Focs shows <strong>Remove it</strong> the next time it opens. To stop blocking sites, turn off <strong>Block sites during focus</strong>.</p>
+      <p class="muted">Browsers using Secure DNS (DNS over HTTPS), a VPN or iCloud Private Relay can get around website blocking.</p>
+
+      <h3>Requirements</h3>
+      <ul>
+        <li>macOS 14 Sonoma or later.</li>
+        <li>An iCloud account, to sync with your iPhone and iPad. Without one, Focs works on this Mac only.</li>
+      </ul>
+
+      <h3>Uninstall</h3>
+      <ol>
+        <li>Quit Focs. This removes any active block.</li>
+        <li>Remove the helper and any leftover block. In Terminal, run:
+<pre><code>sudo bash "/Library/Application Support/Focs/focs-guard.sh" --cleanup
+sudo launchctl remove com.focs.desktop.guard 2&gt;/dev/null
+sudo rm -rf "/Library/Application Support/Focs" /var/log/focs-guard.log /var/log/focs-guard.out</code></pre>
+        </li>
+        <li>Delete the app's data:
+<pre><code>rm -rf ~/Library/Application\ Support/focs-desktop</code></pre>
+        </li>
+        <li>Drag Focs from Applications to the Trash.</li>
+      </ol>
+      <p class="muted">Your synced data stays in Focs's encrypted sync storage and on your other devices. To delete it everywhere, use Delete my data in Focs on iPhone first.</p>
+
+      <h3>Price and privacy</h3>
+      <p>Focs for Mac is free. There is no account to create and no paywall. No ads, analytics or tracking. Read the <a href="/focs/privacy/">privacy policy</a>.</p>
+
+      <h3>Support</h3>
+      <p>Email <a href="mailto:j.create100@gmail.com?subject=Focs%20for%20Mac">j.create100@gmail.com</a> with what happened and your macOS version. More help is on the <a href="/focs/support/">support page</a>.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <svg class="mark" viewBox="0 0 654 654" aria-hidden="true"><circle cx="327" cy="327" r="311.8" fill="none" stroke="#fff" stroke-width="30.5"/><path d="M327 327V109M327 327L489.9 426.8" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>Get some work done.</h2>
+      <div class="actions">
+        <a class="btn" id="download2" href="/focs/mac/Focs-1.0.dmg" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+          Download for Mac
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+  <footer>
+    <span><a href="/focs/">Focs</a> · <a href="/focs/privacy/">Privacy</a> · <a href="/focs/support/">Support</a></span>
+    <span><a href="/">Jonathan Schwartz</a> · <a href="mailto:j.create100@gmail.com">j.create100@gmail.com</a></span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var el = document.getElementById('version');
+  if (!window.fetch || !window.URL || !el) return;
+  fetch('/focs/mac/version.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v) return;
+      if (typeof v.version === 'string') el.textContent = 'Version ' + v.version;
+      var name = typeof v.download === 'string' ? v.download : (typeof v.file === 'string' ? v.file : '');
+      if (!name) return;
+      var url;
+      try { url = new URL(name, location.origin + '/focs/mac/'); } catch (e) { return; }
+      if (url.origin !== location.origin || !/\.dmg$/i.test(url.pathname)) return;
+      ['download', 'download2'].forEach(function (id) { var a = document.getElementById(id); if (a) a.href = url.pathname; });
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Focs for Mac</title>
+    <link>https://jonathanschwartz.dev/focs/mac/</link>
+    <item>
+      <title>Version 1.0</title>
+      <pubDate>Sat, 28 Nov 2026 03:27:05 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First beta of Focs for Mac.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg" type="application/octet-stream" sparkle:edSignature="NCr5InTdglRKXLAO7pUWnVCANH9Iz4sltJTS0PTxTw275zs19qVyBOeGVCa7PO79r+FGIhVi0tP/Oe9rbHvtAA==" length="15314441" />
+    </item>
+  </channel>
+</rss>
