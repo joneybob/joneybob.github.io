@@ -1,10 +1,10 @@
 {
-  "version": "1.0",
-  "build": 30,
+  "version": "1.0.1",
+  "build": 31,
   "url": "https://jonathanschwartz.dev/focs/mac/",
-  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg",
-  "notes": "Today looks like the iPhone; delete calendar events from Focs and imported classes no longer show twice; remove classes or stop them from a week on; combine a recitation into its class; Claude can use Focs (Settings > AI Assistants); Classes without gaps.",
-  "file": "Focs-1.0.dmg",
-  "sha256": "4f8312a12662d608e9e7bbc6048d129455ce7bbb0593fc8a41551ee4fbba3fb1",
-  "size": 15667859
+  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.1.dmg",
+  "notes": "Over 60 bug fixes: sessions recorded once across iPhone and Mac, Canvas deletes sync, 3-hour Flowtime cap, plans stay inside your free time, blocking survives App Nap and time-zone changes, friends sharing stops at once when removed.",
+  "file": "Focs-1.0.1.dmg",
+  "sha256": "8be8f78b3e5a0594b56d0cd04392ac4755ad9ef1e0cd0de82208f446c64a8bf2",
+  "size": 16359151
 }

@@ -4,13 +4,13 @@
     <title>Focs for Mac</title>
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
-      <title>Version 1.0</title>
-      <pubDate>Sat, 28 Nov 2026 21:26:07 GMT</pubDate>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>Version 1.0.1</title>
+      <pubDate>Mon, 07 Dec 2026 00:16:33 GMT</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Today looks like the iPhone; delete calendar events from Focs and imported classes no longer show twice; remove classes or stop them from a week on; combine a recitation into its class; Claude can use Focs (Settings &gt; AI Assistants); Classes without gaps.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.dmg" type="application/octet-stream" sparkle:edSignature="HrBmMflfk6NlTO4CZ+FXQKj6iXFdVDvNVJQ1URyEbDJxZJSmukOS3PAKPKKC3EPEwkz2BKhMRJcH9gUit7S+AQ==" length="15667859" />
+      <description><![CDATA[<p>Over 60 bug fixes: sessions recorded once across iPhone and Mac, Canvas deletes sync, 3-hour Flowtime cap, plans stay inside your free time, blocking survives App Nap and time-zone changes, friends sharing stops at once when removed.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="IgxHHYetjv97Qgq19yY4uw9SfKSjWLiAvY8L7v5tEQVas4GJM1ie/vXzqPAvNUtoDp+7a5sxvgdmCzZ1OJm6CA==" length="16359151" />
     </item>
   </channel>
 </rss>
