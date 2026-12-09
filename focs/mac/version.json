@@ -1,10 +1,10 @@
 {
-  "version": "1.0.1",
-  "build": 31,
+  "version": "1.0.2",
+  "build": 33,
   "url": "https://jonathanschwartz.dev/focs/mac/",
-  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.1.dmg",
-  "notes": "Over 60 bug fixes: sessions recorded once across iPhone and Mac, Canvas deletes sync, 3-hour Flowtime cap, plans stay inside your free time, blocking survives App Nap and time-zone changes, friends sharing stops at once when removed.",
-  "file": "Focs-1.0.1.dmg",
-  "sha256": "8be8f78b3e5a0594b56d0cd04392ac4755ad9ef1e0cd0de82208f446c64a8bf2",
-  "size": 16359151
+  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.2.dmg",
+  "notes": "New Strict Mode in Settings \u203a Blocking: while a session runs, blocking can only get stricter. You can add sites, apps and schedules, but removing or switching them off waits until you stop the timer. Plus the 1.0.2 fixes and polish.",
+  "file": "Focs-1.0.2.dmg",
+  "sha256": "2190852cadaed560b93fac034eca2a04df3d166a12d574e2f4394856c5d3eaf5",
+  "size": 16558385
 }

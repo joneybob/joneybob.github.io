@@ -4,13 +4,13 @@
     <title>Focs for Mac</title>
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
-      <title>Version 1.0.1</title>
-      <pubDate>Mon, 07 Dec 2026 00:16:33 GMT</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Version 1.0.2</title>
+      <pubDate>Wed, 09 Dec 2026 20:15:49 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Over 60 bug fixes: sessions recorded once across iPhone and Mac, Canvas deletes sync, 3-hour Flowtime cap, plans stay inside your free time, blocking survives App Nap and time-zone changes, friends sharing stops at once when removed.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="IgxHHYetjv97Qgq19yY4uw9SfKSjWLiAvY8L7v5tEQVas4GJM1ie/vXzqPAvNUtoDp+7a5sxvgdmCzZ1OJm6CA==" length="16359151" />
+      <description><![CDATA[<p>New Strict Mode in Settings › Blocking: while a session runs, blocking can only get stricter. You can add sites, apps and schedules, but removing or switching them off waits until you stop the timer. Plus the 1.0.2 fixes and polish.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="KnotHGiJNG50FXyfj7yF0gA6Qf+2+qu+pA3KleMhzKJmOqERO/VHFfCwf5muVZmamFygXl45u6aLCpNElin/Cw==" length="16558385" />
     </item>
   </channel>
 </rss>
