@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Add a friend on Focs</title>
+<meta name="description" content="Add a friend on Focs, the focus timer and day planner for students.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --bg: #fff; --fg: #000; --muted: #6b6b6b; --card: #f5f5f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --fg: #fff; --muted: #9a9a9a; --card: #1c1c1e; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 34px; margin: 0 0 4px; }
+  p, li { margin: 0 0 10px; }
+  .muted { color: var(--muted); }
+  .card { background: var(--card); border-radius: 16px; padding: 16px 18px; margin: 24px 0; }
+  a { color: inherit; }
+  .code { font: 600 38px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.18em; margin: 4px 0 0; overflow-wrap: anywhere; }
+  .btn { display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 48px; padding: 12px 18px; margin: 0 0 12px; border-radius: 14px; border: 2px solid var(--fg); font-weight: 600; text-decoration: none; text-align: center; }
+  .btn-primary { background: var(--fg); color: var(--bg); }
+  .btn-secondary { background: transparent; color: var(--fg); }
+  .foot { margin-top: 36px; font-size: 15px; }
+  .foot a { display: inline-block; min-height: 44px; line-height: 44px; margin-right: 18px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Add a friend on Focs</h1>
+  <p class="muted">Friends see your focus time and streak.</p>
+
+  <div class="card" id="has-code" hidden>
+    <p class="muted" style="margin-bottom:0">You were invited with code</p>
+    <p class="code" id="code"></p>
+  </div>
+
+  <div class="card" id="no-code">
+    <p style="margin-bottom:0">This invite link is missing its code. Ask your friend to send it again.</p>
+  </div>
+
+  <a class="btn btn-primary" id="open" href="#" hidden>Open in Focs</a>
+  <a class="btn btn-secondary" href="https://apps.apple.com/app/id6837422136">Get Focs on the App Store</a>
+
+  <p class="muted" id="steps" hidden>Have Focs? Tap Open in Focs. New to Focs? Get it from the App Store, open it once, then tap your friend's link again.</p>
+
+  <p class="foot"><a href="/focs/support/">Support</a><a href="/focs/privacy/">Privacy</a></p>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var c = (params.get('c') || '').trim();
+  var k = (params.get('k') || '').trim();
+  if (!/^[A-Za-z0-9]{6}$/.test(c)) return;
+  c = c.toUpperCase();
+  var href = 'focs://friends?code=' + encodeURIComponent(c);
+  if (/^[A-Za-z0-9]{8,24}$/.test(k)) href += '&k=' + encodeURIComponent(k.toUpperCase());
+  document.getElementById('code').textContent = c;
+  document.getElementById('open').setAttribute('href', href);
+  document.getElementById('has-code').hidden = false;
+  document.getElementById('open').hidden = false;
+  document.getElementById('steps').hidden = false;
+  document.getElementById('no-code').hidden = true;
+})();
+</script>
+</body>
+</html>
