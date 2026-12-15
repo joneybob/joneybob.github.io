@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "build": 36,
+  "version": "1.0.5",
+  "build": 37,
   "url": "https://jonathanschwartz.dev/focs/mac/",
-  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.4.dmg",
-  "notes": "See when friends are studying and for how long. Drag classes and blocked times on the calendar. Timers started on your iPhone show up on your Mac more reliably.",
-  "file": "Focs-1.0.4.dmg",
-  "sha256": "94b21eb275c566bc99b1f142f0f268700f5a702a51a8730de3290dd2636a1d58",
-  "size": 16657218
+  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.5.dmg",
+  "notes": "Simpler Friends list, edit your name from your own page, and fixes for moving far-off classes. Focs for Mac stays free.",
+  "file": "Focs-1.0.5.dmg",
+  "sha256": "48dc991089f25c3d007920920506b5741f1e6c8bea7a064291cec623213576e7",
+  "size": 16636308
 }

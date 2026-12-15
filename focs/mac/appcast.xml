@@ -4,13 +4,13 @@
     <title>Focs for Mac</title>
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
-      <title>Version 1.0.4</title>
-      <pubDate>Tue, 15 Dec 2026 02:34:31 GMT</pubDate>
-      <sparkle:version>36</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Version 1.0.5</title>
+      <pubDate>Tue, 15 Dec 2026 03:41:58 GMT</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>See when friends are studying and for how long. Drag classes and blocked times on the calendar. Timers started on your iPhone show up on your Mac more reliably.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="DQa61Ss5gz45q39pxLiwqxdpeWzXr/t5yv/ao3P3QsIVPS/QrIqLXv7JcCzy9Y29zvRvnru38AK6mKNWt/eaCg==" length="16657218" />
+      <description><![CDATA[<p>Simpler Friends list, edit your name from your own page, and fixes for moving far-off classes. Focs for Mac stays free.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="NYn0BXi2GFTG9Znx1NWBscWyMaxOXkWhs1Zd24PCWvxCW0O9okNc+zD0RzxEJDsxU0Ur7FeXlEojQV5FzQmBDQ==" length="16636308" />
     </item>
   </channel>
 </rss>
