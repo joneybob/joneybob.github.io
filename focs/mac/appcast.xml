@@ -4,13 +4,13 @@
     <title>Focs for Mac</title>
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
-      <title>Version 1.0.2</title>
-      <pubDate>Wed, 09 Dec 2026 20:15:49 GMT</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Version 1.0.3</title>
+      <pubDate>Tue, 15 Dec 2026 01:29:56 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>New Strict Mode in Settings › Blocking: while a session runs, blocking can only get stricter. You can add sites, apps and schedules, but removing or switching them off waits until you stop the timer. Plus the 1.0.2 fixes and polish.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="KnotHGiJNG50FXyfj7yF0gA6Qf+2+qu+pA3KleMhzKJmOqERO/VHFfCwf5muVZmamFygXl45u6aLCpNElin/Cw==" length="16558385" />
+      <description><![CDATA[<p>Timers you start on your iPhone now reach your Mac reliably, including after the Mac wakes from sleep. Moved classes from the iPhone show on the right day.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="WogRCVVBTSA/i+YMHl3yKpzfrw4n/IWFzu5tue8iRcODExPfQyUTfwsdJrWZBpDktVva0D9W2t85AYYFAqS/CA==" length="16623110" />
     </item>
   </channel>
 </rss>
