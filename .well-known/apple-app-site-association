@@ -1,1 +1,1 @@
-{"applinks":{"details":[{"appIDs":["G9VPR39XCZ.JCreate.Focs-Final"],"components":[{"/":"/focs/add","comment":"Friend invite"},{"/":"/focs/add/*","comment":"Friend invite"}]}]}}
+{"applinks":{"details":[{"appIDs":["G9VPR39XCZ.JCreate.Focs-Final"],"components":[{"/":"/focs/add","comment":"Friend invite"},{"/":"/focs/add/*","comment":"Friend invite"},{"/":"/focs/session","comment":"Focs group invite"},{"/":"/focs/session/*","comment":"Focs group invite"},{"/":"/focs/group","comment":"Focs group invite"},{"/":"/focs/group/*","comment":"Focs group invite"}]}]}}
