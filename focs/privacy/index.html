@@ -21,7 +21,7 @@
 <body>
 <main>
   <h1>Focs Privacy Policy</h1>
-  <p class="muted">Last updated December 12, 2026</p>
+  <p class="muted">Last updated December 22, 2026</p>
 
   <div class="card">
     <p><strong>Short version.</strong> Focs has no ads, no analytics and no tracking. Your timer history, tasks and schedule stay on your device unless you pair your iPhone and iPad, and then they are encrypted so only your devices can read them. Your settings and saved spots are kept in your own iCloud unless you turn off iCloud sync. Friends can see your focus totals only if you turn Friends on.</p>
@@ -56,8 +56,8 @@
   <h2 id="google">Google Calendar sign-in</h2>
   <p>You can sign in with Google so Focs can show your Google Calendar events in your day plan, and, if you choose, send Google Calendar invites for study sessions you host. It is optional, Focs works without it, and it may not be in your version yet.</p>
   <ul>
-    <li><strong>What Focs asks for.</strong> Read-only access to your Google calendars, and your email address so Settings can show which account is connected. Only if you turn on "Send Google Calendar invites" for study sessions does Focs ask for one more permission: to create, change and delete events in calendars you own. Until then it cannot change anything.</li>
-    <li><strong>What Focs reads.</strong> The list of your calendars, and for the calendars you pick, your events for about the next two weeks: their titles, times and which calendar they are in.</li>
+    <li><strong>What Focs asks for.</strong> Permission to see the list of your Google calendars and to view the events on them (read-only), and your email address so Settings can show which account is connected. Only if you turn on "Send Google Calendar invites" for study sessions does Focs ask for one more permission: to create, change and delete events in calendars you own. Until then it cannot change anything.</li>
+    <li><strong>What Focs reads.</strong> The list of your calendars, and for the calendars you pick, your events for about the next two weeks on iPhone and three weeks on Mac: their titles, times, locations, descriptions and video call links, whether you accepted or declined them, whether they mark you as busy, and which calendar they are in. In Focs for Mac you can also import classes from a Google calendar. For that, Focs looks up to eight weeks ahead, and the classes you choose become ordinary Focs classes and are included in device sync if you use it.</li>
     <li><strong>How it is used.</strong> To show those events in your schedule and to plan focus time around them. With invites turned on, when you host a study session Focs creates one event for it in your primary Google calendar, with the guests' email addresses you picked, so Google emails them the invite. Focs updates that event when you edit the session and deletes it when you cancel it. It never changes or deletes any other event. Nothing else.</li>
     <li><strong>Where it is kept.</strong> Your device downloads the events straight from Google and they stay on that device. They are not sent to the developer, not stored in iCloud or CloudKit, and not part of device sync, so each device you sign in on keeps its own copy. The sign-in is kept in that device's keychain.</li>
     <li><strong>Guests' email addresses.</strong> The addresses you pick from your contacts for a session are sent only to Google, to add the guests to that event. They stay on your device and are not published with the session.</li>
@@ -69,9 +69,9 @@
     <li><strong>Encrypted in transit.</strong> Focs talks to Google only over encrypted HTTPS (TLS) connections. Your Google data travels between Google and your device and nowhere else.</li>
     <li><strong>Sign-in.</strong> You sign in on Google's own page, in the system's secure sign-in window. Focs never sees or stores your Google password. The sign-in uses OAuth 2.0 with PKCE, and Focs asks for the fewest permissions that make the feature work.</li>
     <li><strong>Access tokens.</strong> The tokens Google gives Focs are stored in the Apple Keychain on that device, which the device encrypts. They are marked for that device only, so they are not included in backups, not synced through iCloud and not copied to your other devices.</li>
-    <li><strong>On-device storage.</strong> Your calendars and events are held in Focs's own private storage on your device. iOS, iPadOS and macOS keep that storage apart from other apps, and it is encrypted with the rest of your device when you use a passcode or password.</li>
+    <li><strong>On-device storage.</strong> Your calendars and events are held in Focs's own private storage on your device. iOS, iPadOS and macOS keep that storage apart from other apps, and it is encrypted with the rest of your device when you use a passcode or password. If you delete a Google event from Focs, Focs remembers its title and time on that device only, so it stays hidden there.</li>
     <li><strong>No server, no staff access.</strong> The developer runs no server that receives Google data, so there is no copy of it outside your device and Google. The developer cannot see it, and no other person or company is given access.</li>
-    <li><strong>Keeping and deleting.</strong> Focs keeps only the events for about the next two weeks and replaces them each time it refreshes. Signing out of Google in Focs Settings, or using Settings &gt; Data &gt; Delete my data, removes the tokens and the Google data from that device and asks Google to revoke the token. Deleting the app removes the calendars and events it held.</li>
+    <li><strong>Keeping and deleting.</strong> Focs keeps only the events in that range (about two weeks on iPhone, three on Mac) and replaces them each time it refreshes. Signing out of Google in Focs Settings, or using Settings &gt; Data &gt; Delete my data, removes the tokens and the Google data from that device and asks Google to revoke the token. Deleting the app removes the calendars and events it held.</li>
   </ul>
   <p>Focs's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
