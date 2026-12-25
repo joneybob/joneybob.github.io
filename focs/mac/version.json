@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "build": 37,
+  "version": "1.0.6",
+  "build": 39,
   "url": "https://jonathanschwartz.dev/focs/mac/",
-  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.5.dmg",
-  "notes": "Simpler Friends list, edit your name from your own page, and fixes for moving far-off classes. Focs for Mac stays free.",
-  "file": "Focs-1.0.5.dmg",
-  "sha256": "48dc991089f25c3d007920920506b5741f1e6c8bea7a064291cec623213576e7",
-  "size": 16636308
+  "download": "https://jonathanschwartz.dev/focs/mac/Focs-1.0.6.dmg",
+  "notes": "A new, cleaner setup that links to your iPhone, Google Calendar sign-in, and assignments from Canvas, Blackboard, Brightspace, Moodle and Schoology. Friends can now add you back. Your Mac asks for its password once to update website blocking. Focs for Mac stays free.",
+  "file": "Focs-1.0.6.dmg",
+  "sha256": "80d3714191e552db0dbe5105e058694e99520cf9ca7bb738afe0e393f5d305df",
+  "size": 17329647
 }

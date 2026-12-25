@@ -4,13 +4,13 @@
     <title>Focs for Mac</title>
     <link>https://jonathanschwartz.dev/focs/mac/</link>
     <item>
-      <title>Version 1.0.5</title>
-      <pubDate>Tue, 15 Dec 2026 03:41:58 GMT</pubDate>
-      <sparkle:version>37</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>Version 1.0.6</title>
+      <pubDate>Fri, 25 Dec 2026 00:35:14 GMT</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Simpler Friends list, edit your name from your own page, and fixes for moving far-off classes. Focs for Mac stays free.</p>]]></description>
-      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="NYn0BXi2GFTG9Znx1NWBscWyMaxOXkWhs1Zd24PCWvxCW0O9okNc+zD0RzxEJDsxU0Ur7FeXlEojQV5FzQmBDQ==" length="16636308" />
+      <description><![CDATA[<p>A new, cleaner setup that links to your iPhone, Google Calendar sign-in, and assignments from Canvas, Blackboard, Brightspace, Moodle and Schoology. Friends can now add you back. Your Mac asks for its password once to update website blocking. Focs for Mac stays free.</p>]]></description>
+      <enclosure url="https://jonathanschwartz.dev/focs/mac/Focs-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="cfjAwlM0LmEErWcdza56j4O3QGvicFjsyMaBKtFJfvYTVn7I9v5MA9FEOdvqpMd+l9YSWFSO7kbThKkiLkXVAw==" length="17329647" />
     </item>
   </channel>
 </rss>
